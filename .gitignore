@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+artifacts/
+test-results/
+playwright-report/
+.DS_Store
+.playwright-cli/
+output/
+*.tsbuildinfo
+_storage/
+ss/
+# Internal reports, kept locally only
+docs/AUDIT-2026-12-TR.md
+docs/ONERILER-2026-12-TR.md

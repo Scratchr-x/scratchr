@@ -1,0 +1,39 @@
+{
+  "name": "scratchr",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "contracts:compile": "node scripts/compile.mjs",
+    "test:model": "node --import tsx --test tests/model.test.ts tests/nft.test.ts",
+    "test:contracts": "node tests/contracts.mjs",
+    "test": "npm run test:model && npm run contracts:compile && npm run test:contracts",
+    "deploy:contract": "node scripts/deploy.mjs"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2",
+    "@phosphor-icons/react": "^2.1.10",
+    "@radix-ui/react-select": "^2.4.1",
+    "motion": "^14.1.0",
+    "next": "16.4.6",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "viem": "^2.57.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.37",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
